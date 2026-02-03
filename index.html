@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom Water Bottles - Premium Branded Solutions</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        /* Global Styles with Light Blended Purple Colors */
+        body {
+            font-family: 'Inter', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #f3e8ff 0%, #faf5ff 50%, #e9d5ff 100%); /* Soft light blended purple gradient background */
+            color: #000000; /* CHANGED: Changed from gray to Pure Black */
+            line-height: 1.6;
+            animation: fadeIn 1s ease-in;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        h1, h2, h3 {
+            font-weight: 600;
+            background: linear-gradient(45deg, #9f7aea 0%, #805ad5 25%, #6b46c1 50%, #553c9a 75%, #44337a 100%); /* Fancy light blended purple gradient for headings */
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            text-shadow: 0 1px 2px rgba(0,0,0,0.1); /* Subtle shadow for neat clarity */
+        }
+        /* HERO SECTION - KEPT EXACTLY AS BEFORE */
+        .hero h1 {
+            color: black; /* Main headline remains black */
+            font-weight: 800;
+            background: none;
+            -webkit-background-clip: initial;
+            -webkit-text-fill-color: initial;
+            text-shadow: none;
+        }
+        .hero p {
+            font-weight: 700;
+            color: black; /* Hero paragraph remains black */
+        }
+        
+        /* OTHER TEXT - MADE PURE BLACK */
+        p, li {
+            font-weight: 300;
+            color: #000000; /* CHANGED: Changed from gray to Pure Black */
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 12px 24px;
+            background: linear-gradient(45deg, #9f7aea 0%, #805ad5 50%, #6b46c1 100%); /* Light blended purple gradient buttons */
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: 600;
+            transition: transform 0.3s, box-shadow 0.3s;
+            box-shadow: 0 4px 15px rgba(159, 122, 234, 0.3);
+        }
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(159, 122, 234, 0.5);
+        }
+        .btn-secondary {
+            background: linear-gradient(45deg, #805ad5 0%, #6b46c1 50%, #9f7aea 100%); /* Varied light purple blend for secondary */
+        }
+        .btn-secondary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(128, 90, 213, 0.5);
+        }
+        /* Header */
+        header {
+            position: sticky;
+            top: 0;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            z-index: 100;
+            animation: slideDown 0.5s ease-out;
+        }
+        @keyframes slideDown {
+            from { transform: translateY(-100%); }
+            to { transform: translateY(0); }
+        }
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px;
+        }
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #000000; /* CHANGED: Changed from gray to Pure Black */
+            font-weight: 400;
+            transition: color 0.3s, transform 0.3s;
+        }
+        nav a:hover {
+            color: #9f7aea;
+            transform: scale(1.05);
+        }
+        /* Sections - More expanded padding for more gap */
+        section {
+            padding: 65px 0; /* Expanded from 55px to 65px for more gap between sections */
+            min-height: auto; /* Allows natural flow */
+            opacity: 0;
+            animation: fadeInUp 1s ease-out forwards;
+        }
+        section#home {
+            min-height: 100vh; /* Keep hero full height */
+        }
+        section:nth-child(1) { animation-delay: 0.2s; }
+        section:nth-child(2) { animation-delay: 0.4s; }
+        section:nth-child(3) { animation-delay: 0.6s; }
+        section:nth-child(4) { animation-delay: 0.8s; }
+        section:nth-child(5) { animation-delay: 1s; }
+        section:nth-child(6) { animation-delay: 1.2s; }
+        section:nth-child(7) { animation-delay: 1.4s; }
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .hero {
+            background: linear-gradient(135deg, #9f7aea 0%, #805ad5 50%, #6b46c1 100%); /* Fancy light blended purple gradient hero */
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+            position: relative;
+            overflow: hidden;
+        }
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('https://via.placeholder.com/1200x600?text=Animated+Purple+Background') no-repeat center center;
+            background-size: cover;
+            opacity: 0.1;
+            animation: zoomIn 10s infinite alternate;
+        }
+        @keyframes zoomIn {
+            from { transform: scale(1); }
+            to { transform: scale(1.05); }
+        }
+        .hero .container {
+            position: relative;
+            z-index: 1;
+        }
+        .hero .bottle-gallery {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin: 20px 0;
+        }
+        .hero img {
+            max-width: 200px;
+            height: auto;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            transition: transform 0.3s;
+        }
+        .hero img:hover {
+            transform: scale(1.05);
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        input, select, textarea {
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            transition: border-color 0.3s;
+        }
+        input:focus, select:focus, textarea:focus {
+            border-color: #9f7aea;
+            box-shadow: 0 0 10px rgba(159, 122, 234, 0.5);
+        }
+        /* Floating WhatsApp Button */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            width: 60px;
+            height: 60px;
+            background: #25d366; /* WhatsApp green */
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+            z-index: 1000;
+            transition: transform 0.3s;
+        }
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+        }
+        .whatsapp-float img {
+            width: 30px;
+            height: 30px;
+        }
+        /* Mobile-First Responsive */
+        @media (max-width: 768px) {
+            nav {
+                flex-direction: column;
+                text-align: center;
+            }
+            .grid {
+                grid-template-columns: 1fr;
+            }
+            .hero .bottle-gallery {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <h1>Orvex</h1> <div>
+                <a href="#home">Home</a>
+                <a href="#about">About Us</a>
+                <a href="#products">Products</a>
+                <a href="#how-it-works">How It Works</a>
+                <a href="#bulk-orders">Bulk Orders</a>
+                <a href="#industries">Industries</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <h1>Custom Branded Water Bottles for Your Business</h1>
+            <p>Personalize with your logo, label, or brand name. Perfect for bulk orders in hotels, cafes, restaurants, events, offices, and corporate gifting. High-quality, hygienic, and delivered on time.</p>
+            <a href="#contact" class="btn">Get a Quote</a>
+            <a href="https://wa.me/918478973550?text=Hi%2C%20I%27m%20interested%20in%20custom%20water%20bottles." class="btn btn-secondary" target="_blank">WhatsApp Us</a>
+            <div class="bottle-gallery">
+                <img src="photo1.jpg" alt="Custom water bottle with forest splash background">
+                <img src="photo2.jpg" alt="Custom water bottle with mountain splash background">
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="container">
+            <h2>About Us</h2>
+            <p>At Orvex, we specialize in premium, personalized water bottles that elevate your brand. Our commitment to quality ensures food-grade, hygienic materials, timely delivery, and reliable bulk supply. Trusted by businesses worldwide for building trust and professionalism.</p>
+        </div>
+    </section>
+
+    <section id="products">
+        <div class="container">
+            <h2>Our Bottle Options</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>250ml Bottle</h3>
+                    <p>Compact and ideal for events or quick servings. Customizable with your logo or label.</p>
+                </div>
+                <div class="card">
+                    <h3>500ml Bottle</h3>
+                    <p>Standard size for offices and cafes. Safe, food-grade plastic.</p>
+                </div>
+                <div class="card">
+                    <h3>750ml Bottle</h3>
+                    <p>Perfect for restaurants and gyms. Full customization options.</p>
+                </div>
+                <div class="card">
+                    <h3>1L Bottle</h3>
+                    <p>Large capacity for hotels and institutions. Durable and hygienic.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="how-it-works">
+        <div class="container">
+            <h2>How Customization Works</h2>
+            <ol>
+                <li><strong>Send Your Logo/Design:</strong> Share your files via email or our portal.</li>
+                <li><strong>Approve Label Mockup:</strong> We'll create a preview for your review.</li>
+                <li><strong>Production:</strong> High-quality printing on food-grade materials.</li>
+                <li><strong>Delivery:</strong> Timely shipping for bulk orders.</li>
+            </ol>
+        </div>
+    </section>
+
+    <section id="bulk-orders">
+        <div class="container">
+            <h2>Bulk Orders & Pricing</h2>
+            <p>We offer special pricing for bulk orders. Pricing depends on quantity, size, and customization. No fixed prices shown—get a personalized quote today.</p>
+            <a href="#contact" class="btn">Request Quote</a>
+        </div>
+    </section>
+
+    <section id="industries">
+        <div class="container">
+            <h2>Industries We Serve</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Hotels</h3>
+                    <p>Branded bottles for guest amenities.</p>
+                </div>
+                <div class="card">
+                    <h3>Cafes & Restaurants</h3>
+                    <p>Custom labels for takeout and dining.</p>
+                </div>
+                <div class="card">
+                    <h3>Events & Weddings</h3>
+                    <p>Personalized for memorable occasions.</p>
+                </div>
+                <div class="card">
+                    <h3>Offices & Corporates</h3>
+                    <p>Bulk gifting and branding solutions.</p>
+                </div>
+                <div class="card">
+                    <h3>Gyms & Institutions</h3>
+                    <p>Hygienic options for fitness and education.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <h2>Contact / Order Now</h2>
+            <form id="inquiry-form">
+                <input type="text" id="name" placeholder="Name" required>
+                <input type="text" id="business" placeholder="Business Name" required>
+                <input type="number" id="quantity" placeholder="Quantity" required>
+                <select id="size" required>
+                    <option value="">Select Bottle Size</option>
+                    <option value="250ml">250ml</option>
+                    <option value="500ml">500ml</option>
+                    <option value="750ml">750ml</option>
+                    <option value="1L">1L</option>
+                </select>
+                <textarea id="details" placeholder="Additional Details" rows="4"></textarea>
+                <button type="submit" class="btn">Submit Inquiry</button>
+            </form>
+            <br><br> <a href="https://wa.me/918478973550?text=Hi%2C%20I%27m%20interested%20in%20custom%20water%20bottles." class="btn btn-secondary" target="_blank">Chat on WhatsApp</a>
+        </div>
+    </section>
+
+    <a href="https://wa.me/918478973550?text=Hi%2C%20I%27m%20interested%20in%20custom%20water%20bottles." class="whatsapp-float" target="_blank">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+    </a>
+
+    <script>
+        // Form submission to send WhatsApp message with inquiry details
+        document.getElementById('inquiry-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('name').value;
+            const business = document.getElementById('business').value;
+            const quantity = document.getElementById('quantity').value;
+            const size = document.getElementById('size').value;
+            const details = document.getElementById('details').value;
+            
+            // Construct WhatsApp message in the specified format
+            const message = `My Inquiry-\n\nName: ${name}\nBusiness: ${business}\nQuantity: ${quantity}\nSize: ${size}\nAdditional details: ${details}`;
+            const whatsappUrl = `https://wa.me/918478973550?text=${encodeURIComponent(message)}`;
+            
+            // Open WhatsApp with the message
+            window.open(whatsappUrl, '_blank');
+            
+            // Optional: Show a confirmation
+            alert('Your inquiry has been sent via WhatsApp! We\'ll get back to you soon.');
+        });
+
+        // Smooth scrolling for nav links
+        document.querySelectorAll('nav a').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
